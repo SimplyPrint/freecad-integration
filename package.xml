@@ -9,7 +9,7 @@
   <license file="LICENSE">MIT</license>
   <url type="repository" branch="main">https://github.com/SimplyPrint/freecad-integration</url>
   <url type="bugtracker">https://github.com/SimplyPrint/freecad-integration/issues</url>
-  <url type="readme">https://github.com/SimplyPrint/freecad-integration/blob/main/README.md</url>
+  <url type="readme">https://raw.githubusercontent.com/SimplyPrint/freecad-integration/main/README.md</url>
   <icon>freecad/simplyprint/resources/icons/simplyprint.svg</icon>
   <pythonmin>3.8</pythonmin>
 

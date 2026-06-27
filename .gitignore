@@ -5,3 +5,4 @@ dist/
 freecad/simplyprint/.env
 tests/_gui_result.txt
 *.FCBak
+.claude
